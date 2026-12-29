@@ -53,6 +53,7 @@
 | [0217-contains-duplicate](https://github.com/Maheswari663/Maheswari/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Maheswari663/Maheswari/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Maheswari663/Maheswari/tree/master/0239-sliding-window-maximum) |
+| [0283-move-zeroes](https://github.com/Maheswari663/Maheswari/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Maheswari663/Maheswari/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/Maheswari663/Maheswari/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Maheswari663/Maheswari/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
@@ -317,6 +318,7 @@
 | [0125-valid-palindrome](https://github.com/Maheswari663/Maheswari/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Maheswari663/Maheswari/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/Maheswari663/Maheswari/tree/master/0143-reorder-list) |
+| [0283-move-zeroes](https://github.com/Maheswari663/Maheswari/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Maheswari663/Maheswari/tree/master/0287-find-the-duplicate-number) |
 | [0295-find-median-from-data-stream](https://github.com/Maheswari663/Maheswari/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/Maheswari663/Maheswari/tree/master/0344-reverse-string) |
